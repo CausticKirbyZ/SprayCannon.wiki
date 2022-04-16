@@ -1,1 +1,7 @@
-sidebar?
+# Home
+
+
+# Install
+# Usage 
+# Modules 
+- spraytype
