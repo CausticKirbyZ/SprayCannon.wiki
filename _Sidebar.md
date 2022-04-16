@@ -8,9 +8,3 @@
 * [Basics](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Basics)
 ### SprayTypes
 * [O365]( https://github.com/CausticKirbyZ/Spraycannon/wiki/SprayType_O365 )
-
-<details>
-<summary>Want to ruin the surprise?</summary>
-<br>
-https://github.com/CausticKirbyZ/Spraycannon/wiki/Install
-</details>
