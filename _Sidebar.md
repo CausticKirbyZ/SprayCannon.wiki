@@ -9,7 +9,7 @@
 ### SprayTypes
 * [O365]( https://github.com/CausticKirbyZ/Spraycannon/wiki/SprayType_O365 )
 
-<details open>
+<details>
 <summary>Want to ruin the surprise?</summary>
 <br>
 https://github.com/CausticKirbyZ/Spraycannon/wiki/Install
