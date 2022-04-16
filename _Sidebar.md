@@ -1,7 +1,8 @@
-# Home
+# Pages
 
 
-# Install
+# [Install]: https://github.com/CausticKirbyZ/Spraycannon/wiki/Install
 # Usage 
-# Modules 
-- spraytype
+# SprayTypes 
+* [O365]: https://github.com/CausticKirbyZ/Spraycannon/wiki/SprayType_O365
+
