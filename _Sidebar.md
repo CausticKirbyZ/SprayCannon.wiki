@@ -7,5 +7,5 @@
 ### Usage 
 * [Basics](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Basics)
 * [WebHooks](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_WebHooks)
-### SprayTypes
+### [SprayTypes](https://github.com/CausticKirbyZ/Spraycannon/wiki/SprayTypes)
 * [O365]( https://github.com/CausticKirbyZ/Spraycannon/wiki/SprayType_O365 )
