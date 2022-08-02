@@ -13,3 +13,17 @@ This will read the provided file in format `user:password` (yes you can still ha
 
 # --strip-user-string, --strip-pass-string 
 This was an added to be able to strip usernamas and passwords in real time without needing to modify the source file. useful in  --user-as-password when using emails. 
+## Example: 
+command: `--strip-pass-string @domain.com --user-as-password`
+
+input: 
+```
+username@domain.com 
+username2@domain.com
+```
+
+What is sprayed: <br>
+`username@domain.com` : `username` <br>
+`username2@domain.com` : `username2` <br>
+
+
