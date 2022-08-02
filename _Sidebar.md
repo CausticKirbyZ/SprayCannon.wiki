@@ -7,9 +7,10 @@
 ### Usage 
 * [Basics](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Basics)
 * [WebHooks](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_WebHooks)
-* [WebHooks](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Jitter)
-* [WebHooks](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Delay)
-* [WebHooks](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Tarets)
+* [Jitter](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Jitter)
+* [Delay](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Delay)
+* [Targets](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Tarets)
+
 
 
 ### [SprayTypes](https://github.com/CausticKirbyZ/Spraycannon/wiki/SprayTypes)
