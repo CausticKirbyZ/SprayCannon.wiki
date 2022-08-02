@@ -1,7 +1,9 @@
 # Credential Input Formats:
 
 ## --user-as-password 
-This should be self explanatory.... it will use the username as the password (duh) 
+This should be self explanatory.... it will use the username as the password (duh) .
+
+
 *now that i think about it... i should also add a flag for using just the username without the @domain.com part of an email....
 
 
