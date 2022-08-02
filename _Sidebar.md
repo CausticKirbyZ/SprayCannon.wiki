@@ -10,6 +10,7 @@
 * [Jitter](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Jitter)
 * [Delay](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Delay)
 * [Targets](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Tarets)
+* [Domain](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Domain)
 
 
 
