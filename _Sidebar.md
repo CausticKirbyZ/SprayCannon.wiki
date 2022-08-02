@@ -1,10 +1,10 @@
 # Manual
 
-
 ### Install
 * [Release Bin](https://github.com/CausticKirbyZ/Spraycannon/wiki/Install_FromBin)
 * [From Source](https://github.com/CausticKirbyZ/Spraycannon/wiki/Install_FromSource)
-### Usage 
+
+### SprayCannon Usage:
 * [Basics](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Basics)
 * [Force](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Force)
 * [Credential Formats](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Formats)
@@ -14,6 +14,7 @@
 * [Targets](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Tarets)
 * [Domain](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Domain)
 
+### [spdb Usage](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_spdb)
 
 
 
