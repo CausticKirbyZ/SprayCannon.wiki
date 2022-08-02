@@ -4,7 +4,7 @@ This type is meant to be used for spraying a targets sonicwall virtualoffice web
 # Example 
 
 ```
-./spraycannon -s vpn_sonicwall_virtualoffice -u myuser@company.com -p mysupergreatpassword1 -t "https://virtualoffice.target.com"
+./spraycannon -s vpn_sonicwall_virtualoffice_5x -u myuser@company.com -p mysupergreatpassword1 -t "https://virtualoffice.target.com"
 ```
 
 # Note 
