@@ -6,11 +6,13 @@
 * [From Source](https://github.com/CausticKirbyZ/Spraycannon/wiki/Install_FromSource)
 ### Usage 
 * [Basics](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Basics)
+* [Credential Formats](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Formats)
 * [WebHooks](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_WebHooks)
 * [Jitter](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Jitter)
 * [Delay](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Delay)
 * [Targets](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Tarets)
 * [Domain](https://github.com/CausticKirbyZ/Spraycannon/wiki/Usage_Domain)
+
 
 
 
