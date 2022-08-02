@@ -7,4 +7,5 @@ This type is meant to be used for spraying a targets sonicwall virtualoffice web
 ./spraycannon -s cisco_vpn -u myuser@company.com -p mysupergreatpassword1 -t "https://virtualoffice.target.com"
 ```
 
-# Note this is the more up to date one! if you need the old one, use "vpn_sonicwall_virtualoffice_5x"
+# Note 
+This is the more up to date one! if you need the old one, use "vpn_sonicwall_virtualoffice_5x"
