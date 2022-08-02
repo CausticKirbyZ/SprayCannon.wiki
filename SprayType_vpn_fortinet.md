@@ -1,4 +1,4 @@
-This type is meant to be used for spraying a targets cisco vpn web login portal.
+This type is meant to be used for spraying a targets fortinet vpn web login portal.
 
 
 # Example 
