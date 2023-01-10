@@ -14,7 +14,7 @@ SprayCannon supports webhooks to notify you when a spray has found a valid set o
 
 
 #### Custom endpoints(expirimental)
-To send webhooks to custom endpoints, you need to use the --webhookcard flag.
+To send webhooks to custom endpoints, you need to use the `--webhookcard` flag.
 
 Placeholders have been allocated for each exportable item: 
 ```
